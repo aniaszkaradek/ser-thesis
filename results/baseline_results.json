@@ -1,0 +1,44 @@
+{
+  "svm": {
+    "best_params": {
+      "clf__C": 100,
+      "clf__gamma": 3e-05,
+      "clf__kernel": "rbf"
+    },
+    "cv_f1_macro": 0.504852472225394,
+    "val": {
+      "accuracy": 0.4943181818181818,
+      "f1_macro": 0.47214074057487476,
+      "f1_weighted": 0.4806645916836471,
+      "f1_per_class": {
+        "angry": 0.6757,
+        "disgust": 0.4314,
+        "fear": 0.4789,
+        "happy": 0.3333,
+        "neutral": 0.3784,
+        "sad": 0.5352
+      }
+    }
+  },
+  "rf": {
+    "best_params": {
+      "clf__max_depth": 10,
+      "clf__min_samples_leaf": 5,
+      "clf__n_estimators": 200
+    },
+    "cv_f1_macro": 0.4580096365612282,
+    "val": {
+      "accuracy": 0.4943181818181818,
+      "f1_macro": 0.466136825901082,
+      "f1_weighted": 0.4864743334898856,
+      "f1_per_class": {
+        "angry": 0.641,
+        "disgust": 0.5231,
+        "fear": 0.5333,
+        "happy": 0.4186,
+        "neutral": 0.2424,
+        "sad": 0.4384
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+nr,file,label,model_prediction,listener_comment,verdict
+1,cremad/1004_TIE_HAP_XX.wav,happy,angry,brzmi trochę jak angry,zgodna z modelem
+2,cremad/1003_TIE_FEA_XX.wav,fear,happy,jak happy,zgodna z modelem
+3,cremad/1039_DFA_FEA_XX.wav,fear,sad,jak smutny,zgodna z modelem
+4,cremad/1039_TAI_DIS_XX.wav,disgust,angry,jak złość,zgodna z modelem
+5,cremad/1039_ITH_SAD_XX.wav,sad,neutral,smutne/neutralne,niejednoznaczne
+6,cremad/1076_IOM_FEA_XX.wav,fear,sad,smutek/neutralny,zgodna z modelem
+7,ravdess/Actor_18/03-01-01-01-02-01-18.wav,neutral,sad,trochę smutek,zgodna z modelem
+8,cremad/1033_DFA_HAP_XX.wav,happy,angry,trochę złość,zgodna z modelem
+9,cremad/1003_WSI_HAP_XX.wav,happy,angry,bardziej radość,zgodna z etykietą
+10,cremad/1067_IWL_FEA_XX.wav,fear,disgust,neutralne; dziwne nagranie,niejednoznaczne

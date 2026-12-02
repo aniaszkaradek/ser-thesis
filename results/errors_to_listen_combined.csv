@@ -1,0 +1,11 @@
+filepath,actor_id,true,predicted
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1004_TIE_HAP_XX.wav,cremad_1004,happy,angry
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1003_TIE_FEA_XX.wav,cremad_1003,fear,happy
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1039_DFA_FEA_XX.wav,cremad_1039,fear,sad
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1039_TAI_DIS_XX.wav,cremad_1039,disgust,angry
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1039_ITH_SAD_XX.wav,cremad_1039,sad,neutral
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1076_IOM_FEA_XX.wav,cremad_1076,fear,sad
+C:\Users\anias\Desktop\ser-project\data\raw\ravdess\Actor_18\03-01-01-01-02-01-18.wav,ravdess_18,neutral,sad
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1033_DFA_HAP_XX.wav,cremad_1033,happy,angry
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1003_WSI_HAP_XX.wav,cremad_1003,happy,angry
+C:\Users\anias\Desktop\ser-project\data\raw\cremad\1067_IWL_FEA_XX.wav,cremad_1067,fear,disgust

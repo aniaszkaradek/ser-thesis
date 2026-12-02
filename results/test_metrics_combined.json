@@ -1,0 +1,106 @@
+{
+  "svm_combined": {
+    "accuracy": 0.5374149659863946,
+    "f1_macro": 0.5298810101924912,
+    "f1_weighted": 0.5337053478566561,
+    "f1_per_class": {
+      "angry": 0.6837,
+      "disgust": 0.5159,
+      "fear": 0.4692,
+      "happy": 0.5211,
+      "neutral": 0.4174,
+      "sad": 0.572
+    }
+  },
+  "rf_combined": {
+    "accuracy": 0.5117157974300831,
+    "f1_macro": 0.5029343864554773,
+    "f1_weighted": 0.5052901999611822,
+    "f1_per_class": {
+      "angry": 0.6588,
+      "disgust": 0.495,
+      "fear": 0.4136,
+      "happy": 0.4433,
+      "neutral": 0.4337,
+      "sad": 0.5732
+    }
+  },
+  "cnn_noaug_combined": {
+    "accuracy": 0.5895691609977324,
+    "f1_macro": 0.5858115679476499,
+    "f1_weighted": 0.5870747992937714,
+    "f1_per_class": {
+      "angry": 0.7404,
+      "disgust": 0.6154,
+      "fear": 0.4989,
+      "happy": 0.5425,
+      "neutral": 0.5487,
+      "sad": 0.569
+    }
+  },
+  "cnn_noaug_combined_s1": {
+    "accuracy": 0.5744520030234316,
+    "f1_macro": 0.5691550677927196,
+    "f1_weighted": 0.5712503806397292,
+    "f1_per_class": {
+      "angry": 0.7564,
+      "disgust": 0.5901,
+      "fear": 0.4783,
+      "happy": 0.5331,
+      "neutral": 0.5076,
+      "sad": 0.5495
+    }
+  },
+  "cnn_noaug_combined_s2": {
+    "accuracy": 0.5767195767195767,
+    "f1_macro": 0.5742758369068494,
+    "f1_weighted": 0.575256152942642,
+    "f1_per_class": {
+      "angry": 0.7229,
+      "disgust": 0.5749,
+      "fear": 0.492,
+      "happy": 0.5425,
+      "neutral": 0.5455,
+      "sad": 0.5679
+    }
+  },
+  "cnn_specaug_combined": {
+    "accuracy": 0.6114890400604687,
+    "f1_macro": 0.6091355577025853,
+    "f1_weighted": 0.6095867601247931,
+    "f1_per_class": {
+      "angry": 0.7565,
+      "disgust": 0.6214,
+      "fear": 0.5316,
+      "happy": 0.5387,
+      "neutral": 0.5959,
+      "sad": 0.6108
+    }
+  },
+  "cnn_specaug_combined_s1": {
+    "accuracy": 0.6311413454270597,
+    "f1_macro": 0.627803707641182,
+    "f1_weighted": 0.627478573977187,
+    "f1_per_class": {
+      "angry": 0.7671,
+      "disgust": 0.6402,
+      "fear": 0.5425,
+      "happy": 0.5714,
+      "neutral": 0.6374,
+      "sad": 0.6083
+    }
+  },
+  "cnn_specaug_combined_s2": {
+    "accuracy": 0.6084656084656085,
+    "f1_macro": 0.6060404629608364,
+    "f1_weighted": 0.6076064651023614,
+    "f1_per_class": {
+      "angry": 0.7308,
+      "disgust": 0.6491,
+      "fear": 0.5428,
+      "happy": 0.5624,
+      "neutral": 0.56,
+      "sad": 0.5912
+    }
+  }
+}
