@@ -1,0 +1,19 @@
+librosa==0.10.2.post1
+soundfile==0.12.1
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.5.1
+torch==2.3.1
+matplotlib==3.9.0
+seaborn==0.13.2
+gradio==5.50.0
+jupyter==1.0.0
+pytest==8.2.2
+tqdm==4.66.4
+pyarrow==16.1.0
+# Transitive dependencies pinned to the versions the demo was tested with.
+huggingface_hub==1.33.0
+fastapi==0.162.0
+pydantic==2.9.2
+h11==0.14.0
+httpcore==1.0.7
